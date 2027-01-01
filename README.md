@@ -199,6 +199,7 @@ print(resp.choices[0].message.content)
 | 创作/可视化 | [humanizer](skills/creative/humanizer/SKILL.md) | Humanize text: strip AI-isms and add real voice. |
 | 创作/可视化 | [manim-video](skills/creative/manim-video/SKILL.md) | Manim CE animations: 3Blue1Brown math/algo videos. |
 | 创作/可视化 | [songwriting-and-ai-music](skills/creative/songwriting-and-ai-music/SKILL.md) | Songwriting craft and Suno AI music prompts. |
+| 创作/可视化 | [ui-self-check](skills/creative/ui-self-check/SKILL.md) | Use when 做界面/可视化设计；交付前跑老板定的 17 条设计自查。 |
 | 邮件 | [email-inbox-triage](skills/email/email-inbox-triage/SKILL.md) | Triage an inbox: prioritize threads, draft replies safely. |
 | 媒体 | [youtube-content](skills/media/youtube-content/SKILL.md) | YouTube transcripts to summaries, threads, blogs. |
 | 笔记 | [obsidian](skills/note-taking/obsidian/SKILL.md) | Read, search, create, and edit notes in the Obsidian vault. |
